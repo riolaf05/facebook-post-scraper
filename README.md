@@ -54,3 +54,8 @@ La risposta conterrà un array di pagine tra cui quelle di cui sei admin, ad ese
     }
   ]
 }
+```
+
+## Sensiment Analysis
+
+Vedi [text](https://github.com/Pinperepette/italian_sentiment).

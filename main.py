@@ -2,8 +2,10 @@ import requests
 import json
 import time
 from typing import List, Dict, Any
+from italian_sentiment import SentimentAnalyzer
 
 limit = 0
+analyzer = SentimentAnalyzer()
 
 def get_facebook_post_comment(post_id: str, access_token: str, limit: int = 100) -> List[Dict[str, Any]]:
     """
@@ -93,3 +95,8 @@ if __name__ == "__main__":
 
     print(f"Recuperati {len(posts)} post.")
     save_to_json(posts)
+
+    sentiment = analyzer.predict_sentiment([comments[0]['message']])
+    print(f"Sentiment del primo commento: {sentiment[0]}")
+
+   
